@@ -1,0 +1,11 @@
+Use case: stylized-concept
+Asset type: cinematic keyframe for image-to-video, shot 04 end / shot 05 start
+Primary request: Dave has fired fish spears at the Truck Hermit Crab, but the spears bounce off harmlessly. Dave is wearing the underwater face mask with transparent lens and visible regulator hose, and the crab keeps advancing from the right toward Dave on the left, forcing him backward. Make the failed attack readable and keep the battle lane open.
+Scene/backdrop: same underwater junkyard cave, with basalt ledges, suspended silt, corroded wreckage, and soft cyan water light from above.
+Subject: Dave recoiling on the left side, harpoons or fish spears bouncing away in front of the crab, the crab’s huge claws and truck shell still dominant on the right.
+Style/medium: high-quality semi-realistic 3D animated feature-film frame; believable impact physics, wet materials, and cinematic underwater motion.
+Composition/framing: exact 16:9 widescreen, side-view action composition, Dave on the left third, boss on the right third, clear line of action between them.
+Lighting/mood: cool cyan underwater light with muted orange rust accents, tense but readable contrast, no crushed blacks.
+Continuity locks: keep Dave’s canonical outfit and body shape, with the face mask remaining on; keep the crab and truck-shell geometry identical to the boss anchor; preserve the same cave layout and left-right geography.
+Constraints: no text, no watermark, no blood, no UI.
+Avoid: visible damage from the spears, fantasy weapons, gunfire, modern military gear, separate vehicle, extra claws, extra limbs, malformed harpoons.

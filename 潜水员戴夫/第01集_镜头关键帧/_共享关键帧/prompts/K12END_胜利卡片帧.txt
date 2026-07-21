@@ -1,0 +1,12 @@
+Use case: stylized-concept
+Asset type: cinematic end-card keyframe for image-to-video, shot 12 end
+Primary request: Create a victory end-card style frame after the battle. Dave is in the foreground holding the harvested crab legs or trophy meat, with the defeated Truck Hermit Crab now reduced to a faint receding shadow in the background. Leave clean negative space for a later “讨伐成功” overlay without putting any text in the image.
+Scene/backdrop: calm deep underwater cave with the same arena floor, dim cyan shaft, rusted wreckage, drifting particles, and a subdued victory atmosphere.
+Subject: Dave centered or slightly left of center, triumphant but still in his same diving gear, trophy visible in his hands; the defeated boss only as a distant shadow or subtle silhouette.
+Style/medium: high-quality semi-realistic 3D animated feature-film frame; polished series-ending composition, not a poster, not a UI screenshot.
+Composition/framing: exact 16:9 widescreen, centered victory composition with plenty of open safe space, Dave fully visible and legible.
+Lighting/mood: calm teal-blue underwater light, soft cyan highlights, gentle rust accents, quiet triumphant feel.
+Continuity locks: preserve Dave’s exact canonical identity and gear; keep the cave layout from the boss arena; keep the boss defeat consistent with the previous shot.
+Constraints: no text, no watermark, no UI, no extra trophies, no logos.
+Avoid: black screen, empty scene, extra characters, live-action realism, cartoon look, cluttered foreground.
+

@@ -1,0 +1,11 @@
+Use case: stylized-concept
+Asset type: cinematic title-background keyframe for image-to-video, shot 01 end
+Primary request: Create a dark underwater title-card background after the opening impact. The image should feel like the screen has just cut to near-black after Dave hits the cave wall, with faint smoke-like silt, bubbles, and very subtle silhouettes of the giant claw and rusted truck shell fading into darkness. Leave the center safe area clean for a later Chinese title overlay, but do not render any text.
+Scene/backdrop: deep underwater junkyard cave darkness, faint cracked rock texture on the left, dim cyan particles, slight amber glow residue from the damaged explosive barrel, almost black edges.
+Subject: mostly atmosphere and silhouette only; no close-up character detail; no readable objects except a faint suggestion of the crab claw and cave wall.
+Style/medium: high-quality semi-realistic 3D animated feature-film frame; cinematic fade-out background, not a graphic poster.
+Composition/framing: exact 16:9 widescreen, clean negative space in the center, subtle visual energy at the edges, safe lower subtitle area.
+Lighting/mood: near-black stormy teal-blue with soft cyan specks and faint orange smoke, suspenseful and title-ready.
+Continuity locks: preserve the underwater cave color palette from the boss arena and the opening impact frame.
+Constraints: no text, no title, no subtitles, no logos, no UI, no watermark.
+Avoid: bright full scene, readable Chinese characters, poster typography, UI card, daylight, flat black without atmosphere, cartoon graphics.

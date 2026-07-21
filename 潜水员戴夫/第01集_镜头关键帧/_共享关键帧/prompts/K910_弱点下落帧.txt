@@ -1,0 +1,11 @@
+Use case: stylized-concept
+Asset type: cinematic keyframe for image-to-video, shot 09 end / shot 10 start
+Primary request: From a high angle above the cave floor, Dave, wearing the underwater face mask with transparent lens and regulator hose, drops the second explosive barrel directly toward the weak point behind the Truck Hermit Crab’s eyes and in front of the rear truck tires. The weak spot should be readable, and the drop trajectory must be obvious.
+Scene/backdrop: same deep cave, with a broad sandy arena floor, suspended wrecks overhead, cyan light shaft from above, and dusty underwater particles.
+Subject: Dave near the top of the frame or upper-left, barrel falling downward, the crab below with the vulnerable gap between eye stalks and tires clearly visible.
+Style/medium: high-quality semi-realistic 3D animated feature-film frame; clear action geography, believable underwater motion, and strong 3D depth.
+Composition/framing: exact 16:9 widescreen, high-angle or top-down feel, the weak spot placed clearly in the right-center zone, the drop path cleanly readable.
+Lighting/mood: cool cyan overhead beam, deep teal surroundings, focused dramatic clarity, no crushed shadows.
+Continuity locks: preserve the same crab shell, truck tires, and Dave identity with the face mask on; preserve the same cavern layout and combat lane.
+Constraints: no text, no watermark, no UI.
+Avoid: ambiguous weak point, blocked view by the claw, hidden tires, overbright haze, cartoon action.
