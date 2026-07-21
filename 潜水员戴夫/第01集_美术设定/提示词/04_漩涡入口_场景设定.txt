@@ -1,0 +1,10 @@
+Use case: stylized-concept
+Asset type: production environment anchor for a consistent 3D animated short series
+Research basis: Gameplay guide screenshots establish the shallow underwater Blue Hole and storm-night vortex with layered rock terraces, colorful corals, dark open water and a bright circular vortex. Preserve those location anchors without Dave, fish markers, treasure UI or any game interface elements.
+Primary request: Create a clean cinematic underwater establishing image of the vortex entrance at roughly thirteen meters depth on a stormy night. Layered basalt reef terraces fill the left half, covered with restrained pink, violet and pale cyan corals. The right third contains a bright white-cyan spherical whirlpool made of spiraling bubbles and curved water trails, floating just above the reef edge. Dark open blue water recedes behind it. The route from the left reef toward the right-side vortex must be visually clear.
+Style/medium: high-quality semi-realistic 3D animated-film environment; stylized rock shapes with believable underwater PBR materials, volumetric light, water haze, particles and bubble physics; not photorealistic and not game-pixel art.
+Composition/framing: exact 16:9 landscape, wide side-view establishing shot, stable left-to-right geography, vortex centered on the right third, generous negative water space around it, no character.
+Lighting/mood: dark storm-filtered blue-green water, the vortex is the main cool white-cyan light source, subtle coral accents, strong readable silhouettes without crushing blacks.
+Materials/textures: rough basalt ledges, soft coral polyps, algae, suspended sediment, luminous bubbles and physically believable refraction.
+Constraints: preserve the researched canonical location and vortex scale; environment only; no characters, no fish markers, no treasure chest, no text, no labels, no logos, no game UI, no watermark.
+Avoid: portal doorway, black hole, magic runes, fantasy symbols, surface tornado, circular frame border, city ruins, bright daylight, photoreal live action, pixel art, flat 2D illustration, excessive neon purple, overdark image, clutter blocking the route.

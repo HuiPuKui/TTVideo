@@ -1,0 +1,10 @@
+Use case: stylized-concept
+Asset type: production environment anchor for a consistent 3D animated short series
+Research basis: Gameplay guide screenshots establish a small dive boat in a dark Blue Hole bay, steep cliffs, diagonal rain and a distant warmly lit sushi boat. Rebuild those location anchors without characters, dialogue boxes, text or game UI.
+Primary request: Create a clean cinematic establishing image of the stormy Blue Hole at night immediately before Dave dives. A compact weathered dive boat sits in the left third, rocking on rough black-blue water. Tall dark basalt cliffs frame both sides of the bay. A faint warm sushi-boat light glows far in the right background. The center sea remains open as the future dive route. Heavy diagonal rain, windblown spray and one distant lightning flash create danger while all major silhouettes remain readable.
+Style/medium: high-quality semi-realistic 3D animated-film environment; stylized geometry with believable PBR water, wet metal, wet rock and fabric; not photorealistic and not toy-like.
+Composition/framing: exact 16:9 landscape, wide eye-level cinematic shot, stable left-to-right geography, no characters, enough open water in the center and right for later action staging.
+Lighting/mood: deep navy storm night, cold cyan lightning and moon glow, small warm amber practical lights on the boats, controlled contrast, readable shadows.
+Materials/textures: rain-streaked painted metal, wet fiberglass hull, soaked ropes, rough volcanic cliffs, choppy reflective sea, mist and spray.
+Constraints: preserve the researched location and boat silhouette; environment only; no text, no labels, no logos, no UI, no watermark.
+Avoid: daylight, tropical sunshine, giant waves hiding the boats, empty ocean without cliffs, modern yacht, pirate ship, fantasy castle, photoreal live action, pixel art, 2D painting, plastic toy water, excessive neon, overdark unreadable image, people, monsters, vortex.
