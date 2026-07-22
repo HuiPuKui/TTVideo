@@ -1,11 +1,12 @@
 Use case: stylized-concept
 Asset type: cinematic title-background keyframe for image-to-video, shot 01 end
-Primary request: Create a dark underwater title-card background after the opening impact. The image should feel like the screen has just cut to near-black after Dave hits the cave wall, with faint smoke-like silt, bubbles, and very subtle silhouettes of the giant claw and rusted truck shell fading into darkness. Leave the center safe area clean for a later Chinese title overlay, but do not render any text.
+Input images: Image 1 is the underwater junkyard boss-cave environment anchor and the edit target. Image 2 is the corrected K01 opening-impact frame and an action, silhouette, palette, and lighting reference. Preserve the cave identity from Image 1 and the aftermath atmosphere from Image 2, but do not keep any visible character.
+Primary request: Transform Image 1 into a dark underwater title-card background immediately after the opening impact. The image should feel like the screen has just cut to near-black after Dave hits the cave wall, with faint smoke-like silt, bubbles, and only very subtle silhouettes of the giant claw and rusted truck shell fading into darkness at the outer edges. Dave and the explosive barrel are no longer visible. Leave the center safe area clean and calm for a later Chinese title overlay, but do not render any text.
 Scene/backdrop: deep underwater junkyard cave darkness, faint cracked rock texture on the left, dim cyan particles, slight amber glow residue from the damaged explosive barrel, almost black edges.
-Subject: mostly atmosphere and silhouette only; no close-up character detail; no readable objects except a faint suggestion of the crab claw and cave wall.
+Subject: mostly atmosphere and silhouette only; no characters; no readable objects except a faint suggestion of the crab claw, truck shell, and cave wall at the outer edges.
 Style/medium: high-quality semi-realistic 3D animated feature-film frame; cinematic fade-out background, not a graphic poster.
 Composition/framing: exact 16:9 widescreen, clean negative space in the center, subtle visual energy at the edges, safe lower subtitle area.
 Lighting/mood: near-black stormy teal-blue with soft cyan specks and faint orange smoke, suspenseful and title-ready.
 Continuity locks: preserve the underwater cave color palette from the boss arena and the opening impact frame.
-Constraints: no text, no title, no subtitles, no logos, no UI, no watermark.
+Constraints: no Dave, no visible person, no explosive barrel, no text, no title, no subtitles, no logos, no UI, no watermark.
 Avoid: bright full scene, readable Chinese characters, poster typography, UI card, daylight, flat black without atmosphere, cartoon graphics.

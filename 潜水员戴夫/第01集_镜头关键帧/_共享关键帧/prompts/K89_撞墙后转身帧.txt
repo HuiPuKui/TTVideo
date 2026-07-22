@@ -1,11 +1,11 @@
 Use case: stylized-concept
 Asset type: cinematic keyframe for image-to-video, shot 08 end / shot 09 start
-Primary request: After Dave lures the crab into a wall impact, the Truck Hermit Crab has slammed into the cracked left rock wall. The crab is briefly stunned, its car lights broken, while Dave, still wearing the underwater face mask with transparent lens and regulator hose, has slipped over the top and is now positioned for the next move. Show the aftermath clearly and keep the cracked wall consistent.
+Primary request: After Dave lures the crab into a wall impact, the Truck Hermit Crab has slammed into the cracked left rock wall. The crab is briefly stunned, its car lights broken, while Dave, still wearing the full underwater-action gear from the new reference including hood, goggles, regulator, hoses, and back tank, has slipped over the top and is now positioned for the next move. Show the aftermath clearly and keep the cracked wall consistent.
 Scene/backdrop: same underwater junkyard cave, with the left wall now visibly cracked, scattered debris, dust-like silt, bent wreckage, and a cyan shaft overhead.
 Subject: crab on the right side mid-recovery from the wall impact, Dave higher and more central or upper-left as he escapes over the top, the broken vehicle-light detail visible.
 Style/medium: high-quality semi-realistic 3D animated feature-film frame; strong action staging, believable underwater collision physics, detailed rust and shell textures.
 Composition/framing: exact 16:9 widescreen, wider aftermath shot, left wall crack highly readable, both characters visible but Dave can be smaller as long as the action path is clear.
 Lighting/mood: dark teal cave with a stronger cyan shaft from above and muted green rust tones from the wreckage.
-Continuity locks: keep the same cracked left wall established earlier, preserve Dave’s canonical identity with face mask and regulator, and preserve the boss’s truck-shell anatomy and tires.
+Continuity locks: keep the same cracked left wall established earlier, preserve Dave’s canonical identity with full underwater gear, and preserve the boss’s truck-shell anatomy and tires.
 Constraints: no text, no watermark, no UI.
 Avoid: intact wall, missing crab shell, missing tires, extra vehicles, blurry action smear, unreadable dark cave.

@@ -1,11 +1,11 @@
 Use case: stylized-concept
 Asset type: cinematic keyframe for image-to-video, shot 10 end / shot 11 start
-Primary request: The first weak-spot hit has just happened. The Truck Hermit Crab is kneeling and shielding its eyes with both giant claws, while Dave, with the underwater face mask worn properly and the regulator hose visible, has the final explosive barrel ready for the finishing strike. The crab should look wounded but not defeated yet.
+Primary request: The first weak-spot hit has just happened. The Truck Hermit Crab is kneeling and shielding its eyes with both giant claws, while Dave, with the full underwater-action gear worn properly including hood, goggles, regulator, hoses, and back tank, has the final explosive barrel ready for the finishing strike. The crab should look wounded but not defeated yet.
 Scene/backdrop: same underwater cave, with the floor stirred up, bubbles and silt around the impact site, and the overhead cyan shaft still visible.
 Subject: crab centered-right with claws covering the face, truck tires and shell still visible, Dave left or upper-left preparing the next throw, barrel clearly present.
 Style/medium: high-quality semi-realistic 3D animated feature-film frame; dramatic but readable, with believable underwater shockwaves and corroded metal texture.
 Composition/framing: exact 16:9 widescreen, mid-range confrontation shot, both Dave and the boss visible, no cropping of the claws or tires.
 Lighting/mood: intense teal-blue environment with a slightly brighter cyan hit glow and drifting bubbles, tense and climactic.
-Continuity locks: preserve Dave’s canonical outfit and exact body proportions, with the face mask on; preserve the boss’s crab anatomy and truck-shell geometry; keep the same cave floor and wall layout.
+Continuity locks: preserve Dave’s canonical outfit and exact body proportions, with full underwater gear on; preserve the boss’s crab anatomy and truck-shell geometry; keep the same cave floor and wall layout.
 Constraints: no text, no watermark, no UI, no gore.
 Avoid: fully defeated boss, missing claws, hidden barrel, extra limbs, broken continuity in the truck shell, overdark frame.

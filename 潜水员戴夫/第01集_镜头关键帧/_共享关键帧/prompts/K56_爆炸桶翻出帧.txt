@@ -1,11 +1,11 @@
 Use case: stylized-concept
 Asset type: cinematic keyframe for image-to-video, shot 05 end / shot 06 start
-Primary request: The Truck Hermit Crab has slammed its claws into the seabed and flipped up three red explosive barrels with faded yellow hazard markings. Dave, now wearing the underwater face mask with transparent lens and visible regulator hose, spots them and begins to move toward the nearest barrel. The barrels are now the critical focal point.
+Primary request: The Truck Hermit Crab has slammed its claws into the seabed and flipped up three red explosive barrels with faded yellow hazard markings. Dave, wearing the full underwater-action gear from the new reference including hood, yellow goggles, black regulator, hoses, and mustard-yellow back tank, spots them and begins to move toward the nearest barrel. The barrels are now the critical focal point.
 Scene/backdrop: same deep cave floor, sand burst, small rocks, rust flakes, algae, and cyan light from above.
 Subject: crab claws planted in the seabed, three red barrels floating or skidding in the water, Dave on the left beginning a quick dash or swim toward the closest barrel.
 Style/medium: high-quality semi-realistic 3D animated feature-film frame; strong underwater particle physics, believable sand plumes, and stylized but grounded action.
 Composition/framing: exact 16:9 widescreen, low-to-mid side angle, the three barrels clearly readable in the middle ground, Dave and crab both visible.
 Lighting/mood: cold teal water with a stronger orange-red accent from the barrels, tense action, readable silhouettes.
-Continuity locks: preserve Dave’s identity and the crab’s boss anatomy exactly; keep the same cave walls and floor layout; keep the barrels as plain red industrial barrels with simple faded hazard symbols, no readable lettering; face mask remains on for all underwater action.
+Continuity locks: preserve Dave’s identity and the crab’s boss anatomy exactly; keep the same cave walls and floor layout; keep the barrels as plain red industrial barrels with simple faded hazard symbols, no readable lettering; full underwater gear remains on for all underwater action.
 Constraints: no text, no UI, no watermark, no extra barrels, no extra creatures.
 Avoid: glossy clean barrels, gasoline fire on the water surface, military crates, separate truck shell, hidden claws, overly dark background.

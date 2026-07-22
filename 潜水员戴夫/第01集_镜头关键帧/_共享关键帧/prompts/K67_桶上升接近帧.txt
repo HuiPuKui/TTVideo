@@ -1,11 +1,11 @@
 Use case: stylized-concept
 Asset type: cinematic keyframe for image-to-video, shot 06 end / shot 07 start
-Primary request: Dave has grabbed the nearest explosive barrel and is rising upward toward the Truck Hermit Crab’s back, aiming for the space above the giant wheels. He is wearing the underwater face mask with transparent lens and visible regulator hose. The barrel should be held tightly against his body as he climbs through the water, with the crab looming below and to the right.
+Primary request: Dave has grabbed the nearest explosive barrel and is rising upward toward the Truck Hermit Crab’s back, aiming for the space above the giant wheels. He is wearing the full underwater-action gear from the new reference: navy hooded suit, yellow transparent goggles, black oxygen mask/regulator, visible hose routing, mustard-yellow back tank, gloves, and fins. The barrel should be held tightly against his body as he climbs through the water, with the crab looming below and to the right.
 Scene/backdrop: same underwater junkyard cave, with the boss shell, overhead wreckage, cyan shafts of light, drifting silt, and the open route upward across the frame.
 Subject: Dave centered-left, clutching a red barrel, moving upward and slightly right; the Truck Hermit Crab occupies the right side below him, truck wheels and rusty shell clearly visible.
 Style/medium: high-quality semi-realistic 3D animated feature-film frame; cinematic underwater weight and inertia, believable fabric and shell materials.
 Composition/framing: exact 16:9 widescreen, upward diagonal composition, Dave’s full body and barrel readable, boss shell and tires still in frame.
 Lighting/mood: cyan top light, darker teal shadows below, a tense action beat with clear depth.
-Continuity locks: preserve Dave’s exact outfit and body proportions, with the face mask and regulator visible; preserve the boss’s truck shell, tires, and claw geometry; keep the same cave geometry and floor placement.
+Continuity locks: preserve Dave’s exact outfit and body proportions, with hood, goggles, regulator, hoses, and oxygen tank visible; preserve the boss’s truck shell, tires, and claw geometry; keep the same cave geometry and floor placement.
 Constraints: no text, no watermark, no UI.
 Avoid: weightless floating, missing barrel, hidden boss, separate truck, extra limbs, huge explosion, unreadable dark frame.

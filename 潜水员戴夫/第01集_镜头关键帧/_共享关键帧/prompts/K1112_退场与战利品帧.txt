@@ -1,11 +1,11 @@
 Use case: stylized-concept
 Asset type: cinematic keyframe for image-to-video, shot 11 end / shot 12 start
-Primary request: The final explosion has passed and the Truck Hermit Crab is retreating into the darker cave tunnel, smoking and damaged. Dave, still wearing the underwater face mask with transparent lens and regulator hose, has moved to the foreground near the discarded claws and is reaching toward the crab legs or the surviving trophy meat, setting up the victory beat.
+Primary request: The final explosion has passed and the Truck Hermit Crab is retreating into the darker cave tunnel, smoking and damaged. Dave, still wearing the full underwater-action gear from the new reference including hood, yellow goggles, black regulator, hoses, and back tank, has moved to the foreground near the discarded claws and is reaching toward the crab legs or the surviving trophy meat, setting up the victory beat.
 Scene/backdrop: same underwater junkyard cave, with smoke-like silt, dim cyan light, rusted wreckage on both sides, and the broad arena floor now calm.
 Subject: retreating boss in the background or right side, Dave in the foreground or left-center, victory aftermath clearly readable.
 Style/medium: high-quality semi-realistic 3D animated feature-film frame; triumphant but still cinematic and believable underwater action realism.
 Composition/framing: exact 16:9 widescreen, battle-worn aftermath composition, enough room for a later victory-card overlay, no cropping of Dave or the crab wreck.
 Lighting/mood: softened teal-blue cave light, subdued amber rust tones, drifting bubbles and particles, victory after tension.
-Continuity locks: preserve Dave’s exact identity and gear with the face mask on; preserve the same cave layout; preserve the crab’s truck-shell geometry and retreat direction.
+Continuity locks: preserve Dave’s exact identity and full underwater gear; preserve the same cave layout; preserve the crab’s truck-shell geometry and retreat direction.
 Constraints: no text, no watermark, no UI.
 Avoid: clean empty cave, fully vanished boss, extra characters, gore, bright daylight, fantasy effects.

@@ -1,0 +1,32 @@
+【输入参数】
+
+- 时长：4秒
+- 画幅：16:9横屏
+- 图片1 URL：镜头01_首帧.png，必须作为精确起始帧
+- 图片2 URL：镜头01_尾帧.png，必须作为精确结束帧
+- 建议模式：首尾帧图生视频 / first-and-last-frame image-to-video
+
+【提交给 Omni 的提示词】
+
+Create a single continuous 6-second cinematic underwater action shot in exact 16:9, using Image 1 as the exact first frame and Image 2 as the exact final frame. Preserve the exact Dave identity, Truck Hermit Crab design, underwater junkyard cave, colors, materials, and left-right staging from the two reference images.
+
+At 0.0-0.8 seconds, continue the immediate aftermath of an underwater explosion. Dave is slammed hard against the cracked rock wall on the left while still gripping the damaged red explosive barrel. His body recoils with believable underwater weight and inertia. A brief impact shake affects the camera, bubbles burst from his regulator, and silt and tiny rock fragments spread outward. Keep the underwater explosion compact: bright bubbles, sediment, and a small orange glow only, never a large terrestrial fireball.
+
+At 0.8-2.8 seconds, the camera rapidly pulls back and then steadies. Dave remains pinned near the left wall, frightened and struggling to recover. The gigantic Truck Hermit Crab advances slightly from the right, pushing one massive dark-red claw toward the lens while its orange-red shell, rust-yellow truck body, and both large black tires remain clearly readable. The claw must feel threatening but must not strike Dave again. Suspended particles, bubbles, drifting smoke-like silt, and subtle underwater current create motion without obscuring the characters.
+
+At 2.8-3.5 seconds, movement slows. Dave's fins and hoses drift naturally in the water while the boss holds its threatening position. Preserve Dave's full underwater equipment at all times: dark navy hood covering his head and ears, yellow goggles sealed over his eyes, black oxygen mask/regulator covering his mouth and lower nose, connected black hoses, mustard-yellow oxygen tank, black gloves, and yellow-black fins.
+
+At 3.5-6.0 seconds, transition quickly through dark drifting silt into Image 2. End exactly on the dark underwater title background with a clean empty center, faint cyan particles, a subtle amber afterglow at the edge, and only very dim silhouettes of the giant claw and truck shell. Do not generate any title or other text.
+
+Camera: close-to-medium action framing, one fast pull-back, one brief impact shake, then stable; no orbit, no cuts before the final dark transition, no extreme zoom, no random camera rotation.
+
+Continuity constraints: do not redesign Dave, the boss, the truck shell, the barrel, or the cave. Do not remove, move, or recolor Dave's hood, goggles, regulator, hoses, oxygen tank, gloves, or fins. Keep the truck physically fused to the crab's back and keep both black tires visible. No exposed hair underwater, no bare mouth, no missing regulator, no missing tank, no missing hoses, no extra limbs, no extra fingers, no duplicated claws, no deformed face, no morphing, no blood, no gore, no subtitles, no title, no readable writing, no logo, no UI, no watermark, no large fireball, no live-action look, no pixel art, no flat 2D anime, no chibi style, and no plastic toy appearance.
+
+【后期剪辑与声音说明，不要作为 Omni 提示词提交】
+
+1. 最后0.5秒在尾帧中央后期添加中文标题：“卡车寄居蟹”。不要让视频模型直接生成文字。
+2. 戴夫对白建议后期配音，不要求模型生成口型或同期人声。戴夫戴着呼吸调节器，嘴部被遮挡，因此中文配音不会出现明显口型违和。
+3. 建议中文台词：“这家伙……居然拿卡车当壳？”从约1.0秒开始，控制在2秒左右说完。
+4. 建议对白处理：男中音、略喘、惊慌中带吐槽；加入轻微水下闷化和呼吸器滤波，但保持字词清楚。
+5. 建议音效：开头水下爆炸余震、撞墙闷响、碎石声、连续气泡声、短促氧气警报；3.5秒处音乐和环境声快速压低，为标题留出重音。
+6. 如果没有合适的戴夫中文声线，可找中文配音演员或使用单独的中文TTS。没有必要改成英文；因为嘴部被调节器遮住，中文旁白式对白最容易贴合画面。
