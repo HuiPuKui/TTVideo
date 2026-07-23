@@ -1,5 +1,5 @@
 Use case: stylized-concept
-Asset type: cinematic keyframe for image-to-video, shot 05 end / shot 06 start
+Asset type: cinematic keyframe for image-to-video, shot 07 end / shot 08 start
 Primary request: The Truck Hermit Crab has slammed its claws into the seabed and flipped up three red explosive barrels with faded yellow hazard markings. Dave, wearing the full underwater-action gear from the new reference including hood, yellow goggles, black regulator, hoses, and mustard-yellow back tank, spots them and begins to move toward the nearest barrel. The barrels are now the critical focal point.
 Scene/backdrop: same deep cave floor, sand burst, small rocks, rust flakes, algae, and cyan light from above.
 Subject: crab claws planted in the seabed, three red barrels floating or skidding in the water, Dave on the left beginning a quick dash or swim toward the closest barrel.

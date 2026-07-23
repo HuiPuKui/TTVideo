@@ -1,0 +1,12 @@
+Use case: identity-preserve
+Asset type: cinematic keyframe for image-to-video, shot 03 end / shot 04 start
+Input images: Image 1 is the approved Dave underwater-action three-view anchor. Image 2 is the approved stormy Blue Hole environment anchor. Preserve Dave's identity, complete diving equipment, the same weathered boat, rail geometry, storm direction and night palette.
+Primary request: Dave has just completed a standard giant-stride entry from the boat. His body has crossed below the black-blue surface at the exact point beside the rail, and a broad white splash, dense bubbles and a brief glimpse of his yellow-black fins mark the entry. The camera remains at water level on the outside of the boat and does not follow him underwater.
+Scene/backdrop: stormy Blue Hole surface at night, the weathered dive boat and rail on the left, rough black-blue water in the foreground, diagonal rain, sea spray, dark basalt cliffs and a distant faint white-cyan glow.
+Subject: the entry splash is the central focal point; Dave is mostly submerged but his fins and mustard-yellow tank may remain briefly readable through spray and foam. Sato is only a small stable silhouette on the deck behind the rail.
+Style/medium: high-quality semi-realistic 3D animated feature-film frame; believable storm water, foam, wet metal and character weight; not live action and not toy-like.
+Composition/framing: exact 16:9 widescreen, low waterline side angle, boat rail left, entry point center, open sea right, no underwater split view.
+Lighting/mood: cold deep-blue storm night, lightning outlining the splash, restrained amber boat light, energetic and dangerous but readable.
+Continuity locks: keep the entry point directly beside the same rail and preserve Dave's full gear, tank color and fin shape so shot 04 can match the same position from below.
+Constraints: no full vortex, no underwater cave, no split-screen above/below view, no text, no UI, no watermark.
+Avoid: head-first cliff dive, missing tank, exposed hair, missing regulator, calm pool splash, daylight, giant portal, Dave standing on water, extra characters.

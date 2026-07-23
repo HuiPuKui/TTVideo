@@ -1,5 +1,5 @@
 Use case: stylized-concept
-Asset type: cinematic keyframe for image-to-video, shot 08 end / shot 09 start
+Asset type: cinematic keyframe for image-to-video, shot 10 end / shot 11 start
 Primary request: After Dave lures the crab into a wall impact, the Truck Hermit Crab has slammed into the cracked left rock wall. The crab is briefly stunned, its car lights broken, while Dave, still wearing the full underwater-action gear from the new reference including hood, goggles, regulator, hoses, and back tank, has slipped over the top and is now positioned for the next move. Show the aftermath clearly and keep the cracked wall consistent.
 Scene/backdrop: same underwater junkyard cave, with the left wall now visibly cracked, scattered debris, dust-like silt, bent wreckage, and a cyan shaft overhead.
 Subject: crab on the right side mid-recovery from the wall impact, Dave higher and more central or upper-left as he escapes over the top, the broken vehicle-light detail visible.

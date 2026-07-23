@@ -1,5 +1,5 @@
 Use case: stylized-concept
-Asset type: cinematic keyframe for image-to-video, shot 09 end / shot 10 start
+Asset type: cinematic keyframe for image-to-video, shot 11 end / shot 12 start
 Primary request: From a high angle above the cave floor, Dave, wearing the full underwater-action gear from the new reference including hood, yellow goggles, black regulator, hoses, and back tank, drops the second explosive barrel directly toward the weak point behind the Truck Hermit Crab’s eyes and in front of the rear truck tires. The weak spot should be readable, and the drop trajectory must be obvious.
 Scene/backdrop: same deep cave, with a broad sandy arena floor, suspended wrecks overhead, cyan light shaft from above, and dusty underwater particles.
 Subject: Dave near the top of the frame or upper-left, barrel falling downward, the crab below with the vulnerable gap between eye stalks and tires clearly visible.

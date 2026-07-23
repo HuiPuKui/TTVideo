@@ -1,0 +1,11 @@
+Use case: stylized-concept
+Asset type: cinematic keyframe for image-to-video, shot 02 end / shot 03 start
+Primary request: At the end of Sato's warning, Dave has accepted the glowing Truck Hermit Crab card and turned toward the nearby boat rail, ready to dive. He presses his yellow goggles with one gloved hand to confirm the seal while keeping the card close to his chest with the other. Sato remains behind him, braced against the storm and pointing toward a faint distant white-cyan glow. Dave has not jumped yet.
+Scene/backdrop: same wet rear deck of the weathered dive boat at stormy night, rough black-blue sea beyond the rail, diagonal rain and spray, dark Blue Hole cliffs, dim amber deck lamps, and only a faint distant vortex glow over the water.
+Subject: Dave in the left foreground pivoting toward the rail, complete ready-to-dive gear visible; Sato in the center-right background wearing a backward red cap and blue sleeveless vest, one hand gripping the rail. Keep a clear deck path between Dave and the rail for the next shot.
+Style/medium: high-quality semi-realistic 3D animated feature-film frame; believable water physics, wet fabric, and cinematic action staging.
+Composition/framing: exact 16:9 widescreen, medium-wide deck composition, Dave foreground-left and Sato background-right, rail and open sea readable, no cropping of heads, hands, mask, tank or card.
+Lighting/mood: storm-night blue with a brief lightning flash, controlled cyan card glow, restrained amber deck reflections, urgent and resolved.
+Continuity locks: preserve Dave's identity, stocky proportions, navy hood, yellow goggles, black regulator, hoses, yellow tank, gloves and fins; preserve Sato's backward red cap, thick eyebrows, blue vest, white sleeves and black shirt; preserve the same boat, cliffs and rain direction from shot 02.
+Constraints: exactly two characters and one card; no full vortex reveal yet; no jump yet; no text, no UI, no watermark.
+Avoid: Dave already airborne, Dave already underwater, giant revealed whirlpool, daylight, calm water, missing card, missing fins, missing tank, Sato in glasses or a suit, extra characters, extra limbs.

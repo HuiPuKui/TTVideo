@@ -1,0 +1,36 @@
+【输入参数】
+
+- 时长：6秒
+- 画幅：16:9横屏
+- 图片1 URL：镜头02_首帧.png，必须作为精确起始帧
+- 图片2 URL：镜头02_尾帧_v4.png，必须作为精确结束帧
+- 建议模式：首尾帧图生视频 / first-and-last-frame image-to-video
+
+【提交给 Omni 的提示词】
+
+Create one continuous 6-second cinematic storm-deck dialogue shot in exact 16:9. Use Image 1 as the exact first frame and Image 2 as the exact final frame. Preserve the exact identities, body proportions, costumes, diving equipment, monster-card design, boat-deck geometry, stormy Blue Hole cliffs, lighting, colors, and left-right character placement from both reference images.
+
+At 0.0-0.6 seconds, begin exactly from Image 1. The small weathered dive boat rocks heavily but believably in the storm. Diagonal rain, windblown spray, wet fabric, puddle reflections, and the rough black-blue sea remain in continuous motion. Sato stands on the right, gripping the rail with one hand and presenting the single glowing Truck Hermit Crab card toward Dave with the other. Dave stands on the left in full ready-to-dive equipment, surprised and attentive. Add only subtle handheld boat sway; do not change the composition abruptly.
+
+At 0.6-3.5 seconds, the camera makes a very slow, restrained push toward the two characters. Sato speaks urgently while keeping his backward red cap secure against the wind. His brows and mouth move naturally with a serious warning, without exaggerated facial animation. He gradually extends the card farther toward Dave. Dave listens, looks from Sato's face to the card, then reaches with one black-gloved hand toward the lower edge. The card stays face-forward and readable, with controlled cyan light reflecting on their wet gloves and faces. Keep exactly one card throughout the handoff.
+
+At 3.5-4.5 seconds, complete one clean physical handoff. Dave's black-gloved hand closes around the lower edge of the card. Sato fully releases the card before moving his hand away; no fingers from Sato remain behind or beside the card. There must never be a third hand, extra fingers, duplicated card, floating card, or ambiguous ownership. Dave briefly studies the monster image while the cyan card glow flickers softly with the lightning.
+
+At 4.5-5.4 seconds, Sato shifts his released arm into a decisive pointing gesture toward the distant white-cyan glow over the sea. His other hand remains available for balance near the rail. Dave follows the gesture with his eyes, tightens his grip on the card, and begins turning his upper body toward the nearby boat rail. Preserve the same deck path and background geography. The distant glow remains small and indistinct; do not reveal a complete vortex.
+
+At 5.4-6.0 seconds, Dave holds the card close to his chest with exactly one black-gloved hand and presses his yellow goggles with his free black-gloved hand to check the seal. Sato holds the final pointing pose. Settle precisely into Image 2, including the same character poses, card position, rail, cliffs, rain direction, cyan lightning and warm amber boat light. Dave remains on deck and does not run or jump yet.
+
+Camera: one continuous medium-wide eye-level shot, a gentle 5-8 percent push-in, restrained natural sway synchronized with the boat, no cuts, no orbit, no whip pan, no fast zoom, no random roll, and no large framing change. Keep both faces, the handoff, the card and the rail clearly readable.
+
+Motion and physics: heavy rain travels consistently in one diagonal direction; clothing and the loose cap strap react subtly to gusts; hoses, tank straps and card movement have believable weight; ocean waves and boat movement are energetic but do not throw either character across the deck. Use one brief lightning flicker during the handoff, without overexposing the subjects.
+
+Continuity constraints: exactly two characters and exactly one monster card. Preserve Dave's stocky body, dark navy hood, yellow sealed goggles, black regulator covering his mouth, connected hoses, navy diving suit, black gloves, mustard-yellow oxygen tank and yellow-black fins at all times. Preserve Sato's stocky identity, backward red cap, thick black eyebrows, blue sleeveless vest, white short sleeves, black shirt, fingerless gloves, gray trousers and brown belt pouch; no glasses and no suit. Only Dave's black-gloved lower hand may touch the card in the final pose. No bare fingers behind the card, no unexplained hand, no extra fingers, no merged hands, no duplicated card, no card redesign, no missing tank, no missing regulator, no exposed Dave hair, no bare Dave mouth, no costume color changes, no face morphing, no character swapping, no extra person, no full vortex, no waterspout, no underwater reef above the surface, no daylight, no subtitles, no readable text, no logo, no UI, no watermark, no live-action realism, no pixel art, no flat 2D anime, no chibi style, and no plastic toy appearance.
+
+【后期剪辑、对白与声音说明，不要作为 Omni 提示词提交】
+
+1. 在画面开始后期叠加“十分钟前”，建议停留约1.2秒后淡出；不要让视频模型生成文字。
+2. 佐藤对白：“暴风雨夜，漩涡里会出现从未记录过的稀有生物！”建议从0.5秒开始，到4.8秒左右结束，语速急促但吐字清楚。
+3. 佐藤声线建议：中低音、认真兴奋、需要稍微提高音量盖过风雨；对白后期加入很轻的甲板空间反射，不要加水下滤波。
+4. 佐藤嘴部可按连续说话状态生成，不强求逐字对口型；后期配音时优先对齐开口、停顿和收口三个节点。
+5. 0.0-4.5秒保留强风、暴雨、船体金属吱响、浪拍船舷和低压雷声；递卡完成时加入短促的卡片能量声和手套摩擦声。
+6. 4.5秒后音乐低频开始上扬；最后0.5秒减少对白，只保留面镜被按紧、氧气瓶与背带碰撞及风雨声，为镜头03的奔跑跳水动作蓄力。

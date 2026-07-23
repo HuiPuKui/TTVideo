@@ -1,5 +1,5 @@
 Use case: stylized-concept
-Asset type: cinematic keyframe for image-to-video, shot 10 end / shot 11 start
+Asset type: cinematic keyframe for image-to-video, shot 12 end / shot 13 start
 Primary request: The first weak-spot hit has just happened. The Truck Hermit Crab is kneeling and shielding its eyes with both giant claws, while Dave, with the full underwater-action gear worn properly including hood, goggles, regulator, hoses, and back tank, has the final explosive barrel ready for the finishing strike. The crab should look wounded but not defeated yet.
 Scene/backdrop: same underwater cave, with the floor stirred up, bubbles and silt around the impact site, and the overhead cyan shaft still visible.
 Subject: crab centered-right with claws covering the face, truck tires and shell still visible, Dave left or upper-left preparing the next throw, barrel clearly present.

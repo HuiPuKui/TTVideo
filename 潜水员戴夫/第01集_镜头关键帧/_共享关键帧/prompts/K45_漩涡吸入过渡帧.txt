@@ -1,0 +1,12 @@
+Use case: identity-preserve
+Asset type: cinematic keyframe for image-to-video, shot 04 end / shot 05 start
+Input images: Image 1 is the approved Dave underwater-action three-view anchor. Image 2 is the approved underwater vortex environment anchor. Preserve Dave's identity, complete diving equipment, the reef layout, vortex geometry and white-cyan lighting language.
+Primary request: After entering from the stormy surface, Dave has stabilized, discovered the underwater vortex and deliberately swum close. The rotating current now catches him at the vortex mouth. His full body is angled feet-first into the white-cyan spiral, one hand reaching forward as bubbles and fins trail behind. Most of his body is still visible outside the vortex so the action remains readable, but he is clearly crossing the threshold.
+Scene/backdrop: shallow Blue Hole reef beneath the storm, broken rain-dark surface high above, layered basalt ledges on the left, the luminous circular vortex on the right, suspended particles and curved bubble trails showing suction direction.
+Subject: Dave crosses from left-center toward the vortex on the right, complete navy hood, yellow goggles, black regulator, hoses, mustard-yellow tank, black gloves and yellow-black fins intact.
+Style/medium: high-quality semi-realistic 3D animated feature-film frame; believable underwater inertia, refracted storm light, volumetric cyan glow and readable stylized anatomy.
+Composition/framing: exact 16:9 widescreen, side-on action composition, Dave and the entire vortex mouth visible, clear left-to-right travel direction, no cropping of fins or tank.
+Lighting/mood: deep teal water with a bright but controlled white-cyan vortex, tense suction energy, silhouettes remain clear.
+Continuity locks: preserve the same entry-side reef geography from shot 04 and establish a clockwise inward spiral that continues unchanged inside shot 05.
+Constraints: no cave or boss reveal yet, no text, no UI, no watermark, no magical doorway shape.
+Avoid: Dave already fully vanished, Dave swimming away from the vortex, missing equipment, reversed flow direction, giant black hole, waterspout, extra divers, flat 2D effects, overexposure.
