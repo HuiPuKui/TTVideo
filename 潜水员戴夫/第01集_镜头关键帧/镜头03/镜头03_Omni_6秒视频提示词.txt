@@ -2,28 +2,27 @@
 
 - 时长：6秒
 - 画幅：16:9横屏
-- 图片1：镜头03_首帧.png，精确起始帧
-- 图片2：镜头03_尾帧.png，精确结束帧
-- 模式：首尾帧图生视频
+- 图片1：镜头03_首帧.png，唯一的场景、船体和机位锁定图，必须精确作为起始帧
+- 图片2：镜头03_尾帧.png，仅作为戴夫装备和“刚开始头先入水”动作参考，不要求复刻其中的船、机位、背景或最终构图
+- 建议模式：首帧图生视频 + 动作参考图；如果只能选首尾帧模式，仍以图片1的场景结构为最高优先级
 
 【提交给 Omni 的提示词】
 
-Create one continuous 6-second cinematic shot in exact 16:9. Use Image 1 as the exact first frame and Image 2 as the exact final frame. Preserve Dave's identity, stocky proportions, complete diving gear, boat-stern geometry, storm, cliffs, lighting and colors. Dave is the only character.
+Create one continuous 6-second cinematic storm-deck shot in exact 16:9. Use Image 1 as the exact first frame and as the permanent spatial blueprint for the entire video. Use Image 2 only as a loose reference for Dave's gear and the final head-first entry pose. Do not copy Image 2's boat shape, platform placement, camera angle, horizon, cliffs, or composition.
 
-At 0.0-1.0 seconds, begin exactly from Image 1. Dave calmly walks toward the open stern dive platform while briefly checking his yellow mask and black regulator with one gloved hand. The small weathered boat rocks naturally in heavy diagonal rain and rough black-blue waves.
+Lock Image 1's world geometry for every frame: same weathered boat hull, same cabin and porthole, same wet deck, same stern-side rail positions, same visible platform and boarding-ladder position, same horizon, same cliffs, same rain direction, same lighting and same camera side. The boat must never stretch, rotate, gain or lose railings, move the ladder, change the stern shape, or turn into a different boat. The camera stays on the same side of the boat throughout; no cut or sudden relocation from side deck to stern.
 
-At 1.0-3.4 seconds, the above-water rear-quarter camera slowly follows Dave for two or three careful steps. He lowers his hand so both arms are free. Keep the low open transom, narrow non-slip platform, two short handrails and boarding ladder unchanged and clearly visible. Dave does not run or slip.
+At 0.0-2.5 seconds, begin exactly from Image 1. Dave calmly walks along the already visible wet deck path toward the boat's fixed stern water-entry point. He is not running. He briefly checks his sealed yellow mask and black regulator with one black-gloved hand, then lowers it. Keep the direction of his walk, the deck path and the stern entry visually continuous in the same frame.
 
-At 3.4-4.5 seconds, Dave reaches the stern platform, places both fins near the edge, bends his knees, leans forward from the hips and extends both arms together toward the water. The camera makes only a small smooth right-and-down adjustment to keep his full body and entry point visible.
+At 2.5-4.4 seconds, the camera makes a slow, restrained follow in the same direction as Dave's walk. Dave arrives at the low stern entry area that has remained visible and unchanged since the first frame. He plants both fins near the edge, bends his knees slightly, leans forward from the hips and brings both arms together in front of him. Keep the boat, rails, ladder and horizon fixed; only Dave and natural rain, waves and reflections move.
 
-At 4.5-6.0 seconds, Dave gently pushes off and makes one controlled head-first dive. His straight arms and hands lead, followed by his yellow mask, head and shoulders. End exactly on Image 2 when his hands, forearms, head and shoulders have entered the water, while most of the yellow tank, waist, legs and fins remain above the surface. Create only a small initial splash and a few bubbles. Do not complete the submersion because shot 04 continues underwater.
+At 4.4-6.0 seconds, Dave begins one controlled head-first entry from that same fixed stern edge. Both arms lead, then his yellow mask, head and shoulders approach and just break the water. End shortly after the first contact: his forearms, head and upper shoulders may be under the surface, while most of the yellow tank, torso, hips, legs and yellow-black fins remain above water. Use only a small tight splash and a few bubbles. Do not force an exact match to Image 2 and do not complete the submersion; shot 04 continues underwater.
 
-Camera: one slow continuous above-water rear-quarter tracking shot; no cut, orbit, whip pan, fast zoom, underwater move, split-level view or abrupt reframing.
+Camera and motion: one continuous above-water medium-wide shot with a gentle 5-8 percent follow movement only. No cut, orbit, whip pan, fast zoom, random roll, underwater camera, split-level view, or sudden change of viewpoint. The boat sways naturally, but cabin, deck, railings, ladder and stern remain rigidly attached and consistent.
 
-Preserve Dave's navy hood and suit, sealed yellow mask, black regulator, connected hoses, black gloves, mustard-yellow tank, harness, belt and yellow-black fins. Preserve believable boat sway, rain, spray, wet reflections and equipment weight. Exactly one Dave; no Sato, red cap, crew, extra person, stray hand, extra fingers, duplicated limbs, card, visible vortex, side-rail jump, feet-first entry, upright jump, giant-stride entry, belly flop, flip, large splash, missing or detached equipment, exposed hair, bare mouth, boat redesign, daylight, text, subtitle, logo, UI, watermark, live-action look, flat 2D style, chibi or toy appearance.
+Continuity constraints: exactly one Dave. Preserve his stocky body, navy hood and suit, sealed yellow mask, black regulator, connected hoses, black gloves, mustard-yellow tank, harness, belt and yellow-black fins. No Sato, red cap, crew, card, extra person, stray hand, extra fingers, duplicated limbs, face morphing, missing or detached gear, exposed hair, bare mouth, side-rail jump, feet-first entry, giant stride, upright jump, belly flop, flip, giant splash, full submersion, vortex, daylight, text, subtitle, logo, UI, watermark, live-action look, flat 2D style, chibi or toy appearance.
 
 【后期说明，不提交给 Omni】
 
-1. 本镜头无对白，只保留暴雨、风浪、甲板脚步、装备碰撞和船体金属声。
-2. 约4.5秒加入轻微俯冲声，结尾加入头肩破水的短促闷响和第一串气泡。
-3. 镜头04从水下同一入水点接续戴夫下沉。
+1. 无对白。保留暴雨、风浪、甲板脚步、装备轻响和船体金属声。
+2. 最后1秒加入头肩破水的短促闷响、小范围水花和第一串气泡，直接接镜头04水下画面。
