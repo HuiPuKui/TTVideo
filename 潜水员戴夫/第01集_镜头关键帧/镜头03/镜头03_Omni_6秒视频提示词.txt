@@ -1,0 +1,29 @@
+【输入参数】
+
+- 时长：6秒
+- 画幅：16:9横屏
+- 图片1：镜头03_首帧.png，精确起始帧
+- 图片2：镜头03_尾帧.png，精确结束帧
+- 模式：首尾帧图生视频
+
+【提交给 Omni 的提示词】
+
+Create one continuous 6-second cinematic shot in exact 16:9. Use Image 1 as the exact first frame and Image 2 as the exact final frame. Preserve Dave's identity, stocky proportions, complete diving gear, boat-stern geometry, storm, cliffs, lighting and colors. Dave is the only character.
+
+At 0.0-1.0 seconds, begin exactly from Image 1. Dave calmly walks toward the open stern dive platform while briefly checking his yellow mask and black regulator with one gloved hand. The small weathered boat rocks naturally in heavy diagonal rain and rough black-blue waves.
+
+At 1.0-3.4 seconds, the above-water rear-quarter camera slowly follows Dave for two or three careful steps. He lowers his hand so both arms are free. Keep the low open transom, narrow non-slip platform, two short handrails and boarding ladder unchanged and clearly visible. Dave does not run or slip.
+
+At 3.4-4.5 seconds, Dave reaches the stern platform, places both fins near the edge, bends his knees, leans forward from the hips and extends both arms together toward the water. The camera makes only a small smooth right-and-down adjustment to keep his full body and entry point visible.
+
+At 4.5-6.0 seconds, Dave gently pushes off and makes one controlled head-first dive. His straight arms and hands lead, followed by his yellow mask, head and shoulders. End exactly on Image 2 when his hands, forearms, head and shoulders have entered the water, while most of the yellow tank, waist, legs and fins remain above the surface. Create only a small initial splash and a few bubbles. Do not complete the submersion because shot 04 continues underwater.
+
+Camera: one slow continuous above-water rear-quarter tracking shot; no cut, orbit, whip pan, fast zoom, underwater move, split-level view or abrupt reframing.
+
+Preserve Dave's navy hood and suit, sealed yellow mask, black regulator, connected hoses, black gloves, mustard-yellow tank, harness, belt and yellow-black fins. Preserve believable boat sway, rain, spray, wet reflections and equipment weight. Exactly one Dave; no Sato, red cap, crew, extra person, stray hand, extra fingers, duplicated limbs, card, visible vortex, side-rail jump, feet-first entry, upright jump, giant-stride entry, belly flop, flip, large splash, missing or detached equipment, exposed hair, bare mouth, boat redesign, daylight, text, subtitle, logo, UI, watermark, live-action look, flat 2D style, chibi or toy appearance.
+
+【后期说明，不提交给 Omni】
+
+1. 本镜头无对白，只保留暴雨、风浪、甲板脚步、装备碰撞和船体金属声。
+2. 约4.5秒加入轻微俯冲声，结尾加入头肩破水的短促闷响和第一串气泡。
+3. 镜头04从水下同一入水点接续戴夫下沉。
