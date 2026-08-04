@@ -1,0 +1,10 @@
+Use case: illustration-story
+Asset type: 16:9 horizontal cinematic keyframe, final frame of shot 01 and first frame of shot 02.
+Input images: Image 1 is the edit target and continuity base; Image 2 is the immutable character reference for 灯豆; Image 3 is only a loose composition reference for seeing the seed in the mud.
+Primary request: Transform Image 1 into the next continuous keyframe. Keep the exact rainy miniature forest location, the same large overhead leaf, the same wet mud, the same puddle, the same seed position, and the same 16:9 composition. 灯豆 is still under the leaf but has lifted its head and leaned slightly out from hiding, noticing the deep-brown oval seed in the right-side muddy puddle for the first time.
+Subject invariants: 灯豆 must remain the same character: orange-red five-petal lantern-fruit shell, cream-white fuzzy body, two small black bean eyes, no mouth, no teeth, small warm orange inner glow, timid and gentle expression. Only one 灯豆 and one seed.
+Scene/backdrop: stormy rainy night miniature forest, wet leaf veins, tiny raindrops, dark blue background, soft shallow depth of field.
+Composition/framing: preserve Image 1 camera angle and spatial layout; 灯豆 on the left under the leaf, seed small on the right in the mud/puddle, not on a leaf.
+Lighting/mood: dark rainy blue environment with restrained warm orange glow from 灯豆; no bright sunrise.
+Constraints: change only 灯豆's posture and gaze so it is now noticing the seed; keep the seed small, deep-brown, oval, wet, and in the exact muddy puddle area. Preserve scale and materials from Image 1.
+Avoid: extra characters, second seed, mouth, teeth, text, logo, watermark, magic beam, laser, explosion, overbright glow, redesigned character, seed on a leaf, large round ball seed, dry ground, daylight.

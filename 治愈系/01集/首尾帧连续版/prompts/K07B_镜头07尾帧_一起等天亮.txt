@@ -1,0 +1,10 @@
+Use case: illustration-story
+Asset type: 16:9 horizontal cinematic keyframe, final frame of shot 07.
+Input images: Image 1 is the edit target and continuity base; Image 2 is the immutable character reference for 灯豆; Image 3 is only a loose reference for the final warm morning mood.
+Primary request: Transform Image 1 into the closing keyframe. 灯豆 has fully recovered a gentle warm orange inner glow. It sits/stands calmly beside the same tiny sprout under the same large leaf, both facing each other softly as they wait for morning. The sprout leans slightly toward 灯豆, with one small leaf and one dew drop. The rain has ended and the forest is quiet.
+Subject invariants: 灯豆 remains identical: orange-red five-petal lantern-fruit shell, cream-white fuzzy body, two black bean eyes, no mouth, no teeth, soft warm inner glow. Only one 灯豆 and one sprout.
+Scene/backdrop: same post-rain miniature forest, same overhead leaf, wet mud and leaf-edge droplets, dawn background warm but not overexposed.
+Composition/framing: preserve the composition from Image 1; close on companionship, no new props.
+Lighting/mood: warm, gentle, healing, quiet final image; the glow from 灯豆 subtly pulses but appears as a still keyframe.
+Constraints: keep exactly one leaf on the sprout and one dew drop; maintain character scale, materials, ground texture, and 16:9 framing.
+Avoid: extra characters, second sprout, flowers, multiple leaves, mouth, teeth, text, logo, watermark, magic beam, laser, overbright sun, camera jump, redesigned character.

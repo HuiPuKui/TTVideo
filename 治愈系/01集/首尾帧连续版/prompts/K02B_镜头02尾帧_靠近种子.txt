@@ -1,0 +1,10 @@
+Use case: illustration-story
+Asset type: 16:9 horizontal cinematic keyframe, final frame of shot 02 and first frame of shot 03.
+Input images: Image 1 is the edit target and continuity base; Image 2 is the immutable character reference for 灯豆; Image 3 is only a loose reference for the original rain-and-seed mood.
+Primary request: Transform Image 1 into the next continuous keyframe. 灯豆 has overcome fear enough to move one small step closer to the seed while staying under the same broad leaf. The deep-brown oval seed remains in the same right-side muddy puddle, wet from rain, only slightly rolled, not enlarged or moved onto a leaf.
+Subject invariants: 灯豆 must remain identical: orange-red five-petal lantern-fruit shell, cream-white fuzzy body, two small black bean eyes, no mouth, no teeth, small warm orange inner glow, timid but caring posture. Only one 灯豆 and one seed.
+Scene/backdrop: same rainy night miniature forest, same large overhead leaf, same wet mud, same puddle, raindrops and leaf-edge water.
+Composition/framing: preserve the camera angle, focal length, and left-to-right layout from Image 1. 灯豆 is slightly nearer to the seed than in Image 1, with attention clearly on the seed.
+Lighting/mood: dark rainy blue-black environment with modest warm orange glow; calm, tender, cautious.
+Constraints: change only 灯豆's position/posture and a tiny seed roll; maintain exact continuity of leaf shape, seed scale, ground texture, rain direction, and color palette.
+Avoid: extra characters, second seed, sprout, seed on leaf, large round seed, mouth, teeth, text, logo, watermark, strong magic effects, laser, sudden daylight, camera jump.

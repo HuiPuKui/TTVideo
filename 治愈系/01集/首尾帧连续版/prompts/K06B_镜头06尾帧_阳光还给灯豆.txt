@@ -1,0 +1,10 @@
+Use case: illustration-story
+Asset type: 16:9 horizontal cinematic keyframe, final frame of shot 06 and first frame of shot 07.
+Input images: Image 1 is the edit target and continuity base; Image 2 is the immutable character reference for 灯豆; Image 3 is only a loose reference for the dawn sprout and dew idea.
+Primary request: Transform Image 1 into the dawn return-of-light keyframe. Rain has stopped. The same seed has just grown one short tiny sprout with exactly one small leaf holding one clear dew drop. Gentle low morning sunlight from the right rear enters the dew drop and creates a soft oval patch of reflected light on 灯豆's chest. 灯豆 is beginning to glow warmly again from inside, surprised and comforted.
+Subject invariants: 灯豆 remains the same small lantern-fruit creature: orange-red five-petal shell, cream-white fuzzy body, two small black bean eyes, no mouth, no teeth. Only one 灯豆, one seed/sprout, one leaf, one dew drop.
+Scene/backdrop: same miniature forest location after rain, same broad overhead leaf, wet mud, rain drops on leaf and ground, cool dawn shifting toward gentle warmth.
+Composition/framing: preserve the spatial relationship from Image 1 as much as possible; the sprout grows from the same seed position. Keep the reflected light as a soft ground/chest patch, not a line or beam.
+Lighting/mood: restrained warm dawn light, 灯豆 re-illuminating softly, peaceful healing mood.
+Constraints: create exactly one short sprout, exactly one small leaf, exactly one dew drop. 灯豆 is no longer fully dark by the end frame, but the glow remains soft and natural.
+Avoid: laser, straight light beam, magic ray, multiple leaves, tall plant, flowers, extra characters, second seed, mouth, teeth, text, logo, watermark, overexposed sunrise, camera jump.

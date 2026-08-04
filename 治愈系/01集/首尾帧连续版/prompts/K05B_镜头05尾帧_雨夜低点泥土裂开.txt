@@ -1,0 +1,10 @@
+Use case: illustration-story
+Asset type: 16:9 horizontal cinematic keyframe, final frame of shot 05 and first frame of shot 06.
+Input images: Image 1 is the edit target and continuity base; Image 2 is the immutable character reference for 灯豆; Image 3 is only a loose reference for the emotional low-point composition.
+Primary request: Transform Image 1 into the quiet emotional low point. The warm orb has fully moved into the seed area, making the seed and a small patch of wet mud glow softly. 灯豆 is now noticeably dark, with almost no inner light, shivering gently but still looking at the seed. Around the seed, the mud has one very thin crack, hinting that life may begin later. There is no visible sprout yet.
+Subject invariants: 灯豆 remains the same character shape and materials: orange-red five-petal shell, cream-white fuzzy body, two black bean eyes, no mouth, no teeth. Only one 灯豆 and one seed.
+Scene/backdrop: same rainy night miniature forest, same large overhead leaf, wet mud and puddle, rain still falling but slightly calmer.
+Composition/framing: preserve camera continuity from Image 1. Seed remains small, deep-brown, oval, and on the ground; glowing patch is beside/around it.
+Lighting/mood: deepest quiet moment, dark blue rain, dim 灯豆, small warm light concentrated at seed.
+Constraints: change only brightness state and the tiny crack in mud. Keep all geometry, leaf, seed position, character identity, and 16:9 framing consistent.
+Avoid: visible sprout, leaf growing from seed, daylight, sunrise, bright 灯豆, large magic effects, laser, extra characters, second seed, mouth, teeth, text, logo, watermark, camera jump.

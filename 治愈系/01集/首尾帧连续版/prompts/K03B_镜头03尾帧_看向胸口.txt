@@ -1,0 +1,10 @@
+Use case: illustration-story
+Asset type: 16:9 horizontal cinematic keyframe, final frame of shot 03 and first frame of shot 04.
+Input images: Image 1 is the edit target and continuity base; Image 2 is the immutable character reference for 灯豆.
+Primary request: Transform Image 1 into the next continuous keyframe. 灯豆 is now standing beside the seed in the same muddy puddle area, still under the same large leaf, after failing to block all the rain. It lowers its head and looks toward the warm light in its own chest, as if deciding to offer it.
+Subject invariants: 灯豆 remains the same small lantern-fruit creature: orange-red five-petal shell, cream-white fuzzy body, two black bean eyes, no mouth, no teeth, soft warm orange glow inside. Only one 灯豆 and one seed.
+Scene/backdrop: stormy rainy night miniature forest, wet leaf veins overhead, wet mud, shallow puddle, rain falling at the same angle.
+Composition/framing: keep the same camera and layout from Image 1; seed remains small, deep-brown, oval, and on the wet ground near 灯豆, never on top of a leaf.
+Lighting/mood: rain remains dark and blue, 灯豆's chest glow is the emotional focus but still soft.
+Constraints: change only the pose: 灯豆 has arms/shell opened a little from trying to shield the seed, then head tilted down toward chest light. Keep seed, leaf, puddle, and overall background consistent.
+Avoid: holding a light orb already, seed sprout, seed on leaf, extra characters, mouth, teeth, text, logo, watermark, magic beam, laser, strong glow, daylight, camera jump.

@@ -1,0 +1,10 @@
+Use case: illustration-story
+Asset type: 16:9 horizontal cinematic keyframe, final frame of shot 04 and first frame of shot 05.
+Input images: Image 1 is the edit target and continuity base; Image 2 is the immutable character reference for 灯豆; Image 3 is only a loose reference for a small warm light orb.
+Primary request: Transform Image 1 into the next continuous keyframe. 灯豆 has gently pushed the last warm-yellow light out of its chest. A small soft glowing orb now rests beside the same deep-brown oval seed in the muddy puddle. 灯豆 is slightly dimmer, still close by and watching with a tender, worried posture.
+Subject invariants: 灯豆 keeps the exact same identity: orange-red five-petal lantern-fruit shell, cream-white fuzzy body, two black bean eyes, no mouth, no teeth. Only one 灯豆, one seed, one small light orb.
+Scene/backdrop: same rainy night miniature forest, same overhead leaf, wet mud, shallow puddle, rain and blue-black background.
+Composition/framing: preserve Image 1 camera angle and object positions. The orb is near the seed, not a beam. Seed stays on the ground in the mud/puddle.
+Lighting/mood: warm orb softly illuminates nearby wet mud and seed; 灯豆's internal glow is reduced but not gone yet; rain remains dark and gentle.
+Constraints: create the orb as a soft small round glow beside the seed; do not redesign character or move the seed. Maintain continuous scale, leaf placement, ground texture, and rain direction.
+Avoid: laser, energy ray, explosion, big sun-like orb, extra objects, second seed, sprout, seed on leaf, mouth, teeth, text, logo, watermark, daylight, camera jump.
