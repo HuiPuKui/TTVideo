@@ -1,0 +1,15 @@
+Create shot 04 end frame for image-to-video generation by editing the uploaded shot 03 end frame.
+
+Use the uploaded shot 03 end frame as the primary layout reference. Preserve the same 9:16 vertical camera angle, grass background, sunlight, tall wooden table, large half-height stool, white plate on the left tabletop, small spoon on the tabletop, table legs, and overall composition.
+
+Required action for shot 04 end frame:
+1. The pink transparent jelly with exactly one strawberry inside has fallen from the tabletop and landed on the grass near Dengdou's feet, slightly to the front/right of Dengdou, under the middle-right side of the table.
+2. The jelly is on the ground now, not midair and not on the table. It remains whole, soft, translucent pink, slightly squashed/flattened from landing, with the strawberry still visible inside. A few grass blades bend under it.
+3. Dengdou did not catch it. Dengdou remains full body visible near the right table leg, with very short rounded mitten-like hands still empty. Dengdou should face the fallen jelly, with front face opening and black bead eyes visible. Dengdou may look slightly downward toward the jelly.
+4. Keep Dengdou's hands as simple soft rounded stubs. No fingers, no human hand shape, no claws.
+
+Character identity:
+Use the Dengdou character reference: cream-yellow wool-felt body, orange-red five-lobed lantern fruit shell hood, two black bead eyes, no mouth, no teeth. Only one Dengdou.
+
+Hard constraints:
+No red boxes, no annotation marks, no text, no logo, no watermark, no poster, no advertisement, no extra characters, no animals, no mouth, no teeth, no fingers. Do not add extra jelly, extra plate, or oversized spoon. Do not move the plate from the left side of the table. Keep the table and stool proportions consistent with the table/stool reference.
