@@ -1,9 +1,0 @@
-Use case: illustration-story
-Asset type: 9:16 vertical keyframe
-Style/medium: miniature 3D animation keyframe, plush toy character, soft felt and fur texture, gentle cinematic realism
-Scene/backdrop: snowy miniature forest clearing in front of a tiny cabin, blue-hour twilight, warm yellow cabin windows, blue-white snow, sparse short grass, shallow depth of field
-Subject: 灯豆, same character identity every time, cream-yellow fuzzy body, orange-red lantern-fruit shell head, tiny black bean eyes, tiny warm smile mouth, red knitted scarf, soft warm orange inner glow
-Composition/framing: close-up vertical composition, mostly full body visible, stable camera, clean foreground snow, consistent spatial layout across shots
-Lighting/mood: cool blue snowlight mixed with warm cabin glow and a gentle orange inner glow from 灯豆, cozy, healing, calm
-Constraints: keep exactly one 灯豆, preserve the same scarf, body proportions, and face design, preserve the same snowy cabin environment, no extra people, no other animals, no extra hands, no text, no logos, no watermark, no abrupt camera change, no redesigned scene
-Avoid: duplicated characters, background drift, daylight look, overexposed glow, heavy motion blur, cropped body, extra props that were not mentioned, unrealistic snowman shapes

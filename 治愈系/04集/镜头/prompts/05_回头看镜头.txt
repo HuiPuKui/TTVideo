@@ -1,9 +1,0 @@
-Primary request: 灯豆 turns back and looks directly into the camera, noticing the viewer.
-Input images:
-- Image 1: shot 04 continuity base.
-- Image 2: 灯豆 character reference.
-- Image 3: snowy cabin environment reference.
-Action: after the happy jump, 灯豆 pauses, turns its head and body toward the lens, and makes clear eye contact as if it has noticed someone behind the camera. Keep the expression gentle, curious, and slightly surprised.
-Composition/framing: maintain the same environment and camera distance as the previous shot, keep the completed snowman behind 灯豆, let the gaze read clearly.
-Constraints: preserve the winter clearing, the cabin lights, the scarf, and the plush texture; no extra characters, no new props, no scene shift.
-Avoid: looking away from camera, changing to a new angle, changing the cabin, adding hands/shadows from a viewer, overacting.

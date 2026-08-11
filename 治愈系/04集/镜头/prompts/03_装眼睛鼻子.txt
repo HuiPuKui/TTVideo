@@ -1,9 +1,0 @@
-Primary request: 灯豆 installs the snowman eyes and carrot nose using the props already on the ground.
-Input images:
-- Image 1: shot 02 continuity base.
-- Image 2: 灯豆 character reference, preserve identity and scarf.
-- Image 3: snowy cabin environment reference, preserve the exact same winter clearing.
-Action: 灯豆 carefully places the two stone eyes and the carrot nose onto the snowman face. The eyes and nose should be the same props already prepared in the scene, not newly invented objects. The snowman now reads clearly as a cute finished figure in progress.
-Composition/framing: close-up with 灯豆's hands and the snowman face both visible, stable composition, same environment and scale as the previous shots.
-Constraints: keep the same camera feel and background, do not add a hat, mouth, or extra facial features unless they are already part of the established scene, do not change 灯豆's expression or outfit.
-Avoid: new props, missing prepared stones, the wrong nose material, background drift, extra characters, sudden pose changes.

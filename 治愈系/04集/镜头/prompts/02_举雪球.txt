@@ -1,9 +1,0 @@
-Primary request: close-up keyframe of 灯豆 lifting the same snowball with both hands.
-Input images:
-- Image 1: shot 01 continuity base, keep the same framing and prop placement.
-- Image 2: 灯豆 character reference, preserve identity, scarf, proportions, tiny smile mouth, and plush texture.
-- Image 3: snowy cabin environment reference, preserve the exact same winter clearing and lighting.
-Action: 灯豆 carefully raises the nearly finished snowball upward with both hands, preparing to place it on the snowman body. The completed snowman base remains in the same position, and the ready-made eyes and carrot nose are still on the ground in the same places.
-Composition/framing: same close-up composition and camera distance as shot 01, no layout redesign, the lifted snowball should be clearly visible above the body base.
-Constraints: keep the environment exactly the same as shot 01, preserve the snow texture, cabin background, and prop placement, do not introduce a new angle, do not add or remove props.
-Avoid: full snowman already assembled, changed lighting, changed camera, extra characters, extra snowfall, cropped hands, drifting background.
