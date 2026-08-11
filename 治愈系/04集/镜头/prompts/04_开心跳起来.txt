@@ -1,0 +1,9 @@
+Primary request: 灯豆 has finished the snowman and jumps happily in place.
+Input images:
+- Image 1: shot 03 continuity base.
+- Image 2: 灯豆 character reference.
+- Image 3: snowy cabin environment reference.
+Action: 灯豆 has stepped back from the snowman and makes a small joyful hop, expressing delight with the body rather than with exaggerated facial expression. The large snowman stands complete behind it, still in the same spot.
+Composition/framing: same close-up area, the completed snowman must remain visible in the background, 灯豆 should still feel rooted in the same scene.
+Constraints: keep the snowman finished and unchanged, keep the same snowy cabin background, do not add new objects or new characters, preserve the plush toy look and the scarf.
+Avoid: abrupt camera move, new scenery, full-body crop that removes the snowman, over-the-top cartoon face, motion blur, duplicate snowmen.

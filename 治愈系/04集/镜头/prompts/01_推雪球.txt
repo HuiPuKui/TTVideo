@@ -1,0 +1,8 @@
+Primary request: close-up keyframe of 灯豆 pushing a nearly finished snowball that will become the snowman head.
+Input images:
+- Image 1: 灯豆 character reference, preserve identity, scarf, proportions, tiny smile mouth, and fuzzy plush texture.
+- Image 2: snowy cabin environment reference, preserve the exact same winter clearing, cabin placement, snow texture, and blue-hour lighting.
+Action: 灯豆 leans forward and pushes the snowball with both hands. A completed snowman base already exists in the scene. On the snow beside the work area, the snowman eyes (two small stones) and the carrot nose are already placed and waiting for later use. The snowball should look almost done, as if it will be finished in the next second.
+Composition/framing: close-up, stable vertical framing, snowball and 灯豆 dominate the foreground, the snowman base remains clearly visible, all prepared props should still be in frame.
+Constraints: keep the background exactly consistent with the environment reference, do not change the cabin, do not add new objects, do not remove the prepared eyes and nose, do not make the head already attached.
+Avoid: empty scene, missing snowman base, new scenery, extra characters, extra props, mouth changes on 灯豆, hard cuts, exaggerated comedy pose, motion blur.

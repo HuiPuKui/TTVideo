@@ -1,0 +1,7 @@
+Primary request: 灯豆 crouches down to build a tiny snowman.
+Input images:
+- Image 1: shot 05 continuity base, preserve the same character identity, completed large snowman, snowy cabin background, and lighting.
+Action: 灯豆 kneels or crouches and carefully stacks a tiny snowman on the snow. The large completed snowman remains in the background as a size reference. The tiny snowman should clearly echo the same design language as the big one, just smaller and cuter.
+Composition/framing: keep the large snowman in the back and the tiny snowman in the foreground work area, stable close-up, clear readable action.
+Constraints: the tiny snowman must match the big one in style and materials, use tiny stone eyes and a tiny carrot nose, keep the same snowy cabin background, no extra characters.
+Avoid: giant snowman, changed environment, missing large snowman, extra props, different character colors, noisy background clutter.

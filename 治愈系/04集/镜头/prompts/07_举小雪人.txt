@@ -1,0 +1,7 @@
+Primary request: 灯豆 lifts the finished tiny snowman with both hands and offers it to the viewer.
+Input images:
+- Image 1: shot 06 continuity base, preserve the same character identity, tiny snowman, completed large snowman, snowy cabin background, and lighting.
+Action: 灯豆 raises the tiny snowman toward the camera in a clear gift-like gesture, as if giving it to the viewer. The tiny snowman should be the foreground focus, while 灯豆 and the large snowman remain visible behind it.
+Composition/framing: front/back composition, the tiny snowman clearly leading the frame, 灯豆 still readable behind it, same snowy cabin background and blue-hour glow.
+Constraints: keep the gift posture stable and clear, preserve the same scenery and lighting, do not introduce new objects, do not crop away the large snowman.
+Avoid: motion blur, new scenery, changed camera angle, extra characters, extra hands, empty foreground, inconsistent snowman design.
